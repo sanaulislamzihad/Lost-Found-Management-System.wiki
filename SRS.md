@@ -198,7 +198,7 @@ I want to register an account on the system
 
 *so that, I can securely access lost and found services under my own identity.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User has to provide full name, university/employee ID, email, and password to register.
 
@@ -216,7 +216,7 @@ I want to log in and log out of the system
 
 *so that, I can access my account securely and end my session when done.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User can log in using their registered email and password.
 
@@ -236,7 +236,7 @@ I want to report a lost item
 
 *so that, other users or the finder can help me get it back.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User has to enter item name, category, description, last known location, and date lost.
 
@@ -254,7 +254,7 @@ I want to edit or delete my own lost item report
 
 *so that, I can correct mistakes or remove the post once the item is recovered.*
 
-**✅ Confirmation (Acceptance Criteria):**
+**Confirmation (Acceptance Criteria):**
 
 - User can only edit or delete reports that they personally created.
 
@@ -270,7 +270,7 @@ I want to report a found item
 
 *so that, the rightful owner can be notified and reclaim their belonging.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User has to enter item name, category, description, location found, and date found.
 
@@ -288,7 +288,7 @@ I want to edit or delete my own found item report
 
 *so that, I can keep the listing accurate or remove it once the item is returned.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User can only edit or delete reports that they personally created.
 
@@ -304,7 +304,7 @@ I want to search lost and found items by keyword
 
 *so that, I can quickly check if my item has already been found or reported.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User can search by item name, category, or description keyword.
 
@@ -320,7 +320,7 @@ I want to filter items by category, location, or date
 
 *so that, I can narrow down results and find relevant items quickly.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User can select one or more filters: category, location, and date range.
 
@@ -338,7 +338,7 @@ I want to claim an item
 
 *so that, I can retrieve my lost item from the finder or security office.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User has to select the found item post and submit a claim request.
 
@@ -356,7 +356,7 @@ I want to verify claims and approve or reject them
 
 *so that, items are only released to their rightful owners.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - Security Officer can view a list of all pending claim requests, sorted by submission date.
 
@@ -376,7 +376,7 @@ I want to receive notifications about my activity
 
 *so that, I stay updated about my reports, claims, and matching items without checking manually.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - System will notify the user when their claim is approved or rejected.
 
@@ -396,7 +396,7 @@ I want to view and edit my profile information
 
 *so that, my contact details stay accurate and I control what others can see.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User can view their name, ID, email, and phone number on a profile page.
 
@@ -410,7 +410,7 @@ I want to view the history of my own lost/found reports and claims
 
 *so that, I can track the status of everything I have posted or claimed.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - User can view a list of all lost/found items they have reported, with current status.
 
@@ -426,7 +426,7 @@ I want to manage user accounts
 
 *so that, I can keep the platform's user base accurate and safe.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - Admin can view a list of all registered users with their role and status.
 
@@ -440,7 +440,7 @@ I want to manage item posts and categories
 
 *so that, the platform remains organized and free of duplicate or inappropriate content.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - Admin can view, edit, or remove any lost/found item post.
 
@@ -454,7 +454,7 @@ I want to view system-wide reports and statistics
 
 *so that, I can monitor overall platform activity and performance.*
 
-**✅ Confirmation (Acceptance Criteria):**
+** Confirmation (Acceptance Criteria):**
 
 - Admin can view total counts of lost items, found items, and successful claims.
 
