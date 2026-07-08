@@ -10,7 +10,7 @@
 |---|---|
 | Md Sanaul Islam Zihad | 2311774042 |
 | Shahed Mehbub Shourov | 2231427042 |
-| Jannatun Ferdousi | 2232429043 |
+| Jannatun Ferdousi | 2232429042 |
 | Natasha Anwar | 2233128642 |
 | Rhidita Rahman  | 2311267042 |
 
