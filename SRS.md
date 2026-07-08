@@ -12,6 +12,7 @@
 | Shahed Mehbub Shourov | 2231427042 |
 | Jannatun Ferdousi | 2232429043 |
 | Natasha Anwar | 2233128642 |
+| Rhidita Rahman  | 2311267042 |
 
 **Course:** Software Engineering (CSE - 327)
 **Institution:** North South University
