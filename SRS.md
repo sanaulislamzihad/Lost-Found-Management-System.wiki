@@ -165,6 +165,8 @@ Students and staff will use this application whenever they lose or find an item 
 
 - Platform: Python, Django Framework.
 
+- Frontend: HTML5, CSS3, Bootstrap, JavaScript
+
 ### 2.4 Constraints
 
 - The application has to be developed using the Python / Django framework.
