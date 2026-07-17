@@ -3,7 +3,7 @@
 *Python Coding Standards — Project Reference*
 
 **Project:** Lost & Found Management System
-**Scope:** Naming • Code Layout • Documentation • Access Modifiers
+**Scope:** Naming • Code Layout • Documentation • Access Modifiers • Coding Standard Choice
 
 ## Prepared by
 
@@ -15,6 +15,8 @@
 
 ## Table of Contents
 
+- [What is a Coding Standard?](#what-is-a-coding-standard)
+- [Why We Use PEP 8](#why-we-use-pep-8)
 - [Naming Convention](#naming-convention)
   - [1. General](#1-general)
   - [2. Packages & Modules](#2-packages--modules)
@@ -33,7 +35,40 @@
   - [1. Documentation Strings](#1-documentation-strings)
   - [2. Comments](#2-comments)
   - [3. Access Modifiers](#3-access-modifiers)
+- [PEP 8 vs. Google Python Style Guide](#pep-8-vs-google-python-style-guide)
+  - [Comparison Table](#comparison-table)
+  - [Code Example — Imports](#code-example--imports)
+  - [Code Example — Docstrings](#code-example--docstrings)
+  - [Code Example — Exception Handling](#code-example--exception-handling)
+  - [Why PEP 8 Is the Best Fit for This Project](#why-pep-8-is-the-best-fit-for-this-project)
 - [References](#references)
+
+---
+
+## What is a Coding Standard?
+
+A **coding standard** is a set of guidelines, rules, and conventions that developers agree to follow when writing source code for a project. It covers things like how to name variables and classes, how to indent and format code, how to write comments and documentation, and how to structure files and modules.
+
+A coding standard is not about enforcing one "correct" way to write logic — it's about consistency. When every member of a team writes code in the same style, the codebase becomes easier to read, easier to review, easier to debug, and easier to maintain, even for someone who didn't originally write that part of the code.
+
+For a team project like the **Lost & Found Management System**, where multiple developers contribute to the same codebase, a shared coding standard ensures that:
+
+- Code written by different team members looks and feels consistent.
+- New contributors can understand the codebase faster.
+- Code reviews focus on logic and design, not formatting arguments.
+- Bugs caused by unclear or inconsistent naming/structure are reduced.
+
+## Why We Use PEP 8
+
+**PEP 8** (Python Enhancement Proposal 8) is the official style guide for Python code, written by Guido van Rossum, Barry Warsaw, and Nick Coghlan. It is the most widely adopted coding standard in the Python ecosystem, and our team chose it as the primary coding standard for this project for the following reasons:
+
+- **Official & industry-standard:** PEP 8 is maintained by the Python core development team and is the de facto standard followed by the vast majority of Python projects, libraries, and frameworks.
+- **Simple and easy to learn:** Its rules are straightforward and well documented, making it easy for a small student team to learn and apply consistently within a limited project timeline.
+- **Django compatibility:** Since our project uses Django, and Django's own coding style is built directly on top of PEP 8, following PEP 8 keeps our code naturally aligned with the framework's conventions.
+- **Tool support:** PEP 8 is directly supported by common Python tools such as `flake8`, `pylint`, `autopep8`, and `black`, so our code can be checked and auto-formatted with minimal extra configuration.
+- **Right amount of structure:** PEP 8 provides enough structure for consistency and readability without the heavier overhead (mandatory type hints, strict docstring formats, forbidden bare `except`) that larger, enterprise-style guides like Google's require — overhead that isn't necessary for a single-semester, 4-member academic project.
+
+A detailed side-by-side comparison of PEP 8 against the Google Python Style Guide, along with the full reasoning behind this choice, is provided later in this document under [PEP 8 vs. Google Python Style Guide](#pep-8-vs-google-python-style-guide).
 
 ---
 
@@ -285,8 +320,104 @@ class Geek:
 
 ---
 
+## PEP 8 vs. Google Python Style Guide
+
+Two Python coding standards were reviewed for this project: **PEP 8** (the official Python style guide) and the **Google Python Style Guide** (Google's internal standard, released publicly). The table below compares them, followed by code examples that show where the two differ.
+
+### Comparison Table
+
+| Aspect | PEP 8 | Google Python Style Guide |
+|---|---|---|
+| Origin | Official Python style guide, maintained by Python core developers | Google's internal style guide, released publicly for Python code |
+| Line length | 79 characters | 80 characters |
+| Indentation | 4 spaces | 4 spaces (same) |
+| Imports | Allows wildcard imports (`from x import *`) in limited cases | Wildcard imports strictly forbidden; imports must be grouped and sorted |
+| Docstrings | Recommended for public modules/classes/functions | Mandatory, with a strict Args/Returns/Raises format |
+| Type hints | Optional, not enforced | Strongly encouraged for most new code |
+| Exception handling | General guidance; bare `except` discouraged but not strictly banned | Bare `except:` is strictly forbidden |
+| Scope / audience | General-purpose, fits any Python project of any size | Designed for large-scale, enterprise codebases with many contributors |
+| Django compatibility | Django Coding Style is built directly on top of PEP 8 | Not specifically aligned with Django's own style guide |
+| Learning curve for a student team | Simple, widely taught, easy to adopt quickly | More rules to learn and enforce; heavier for a small project |
+
+### Code Example — Imports
+
+**PEP 8** (allows wildcard imports in limited cases):
+
+```python
+# Allowed under PEP 8 in some cases
+from module import *
+```
+
+**Google Style** (wildcard imports strictly forbidden; imports grouped and sorted):
+
+```python
+# Correct under Google Style
+import os
+import sys
+
+from myapp.models import Item
+from myapp.models import Claim
+```
+
+### Code Example — Docstrings
+
+**PEP 8** (docstring is recommended, free-form):
+
+```python
+def get_item(item_id):
+    """Return the item matching the given id."""
+    return Item.objects.get(id=item_id)
+```
+
+**Google Style** (docstring is mandatory, with a strict Args/Returns format):
+
+```python
+def get_item(item_id):
+    """Return the item matching the given id.
+
+    Args:
+        item_id: The primary key of the item to fetch.
+
+    Returns:
+        The Item object matching item_id.
+    """
+    return Item.objects.get(id=item_id)
+```
+
+### Code Example — Exception Handling
+
+**PEP 8** (bare except is discouraged, but not strictly forbidden):
+
+```python
+try:
+    process_claim(claim)
+except:
+    pass
+```
+
+**Google Style** (bare except is strictly forbidden — a specific exception must be caught):
+
+```python
+try:
+    process_claim(claim)
+except ClaimValidationError as e:
+    log_error(e)
+```
+
+### Why PEP 8 Is the Best Fit for This Project
+
+- Our project is a small, academic, team-based Django application — not a large enterprise codebase — so PEP 8's simpler, general-purpose rules are enough without the extra overhead of Google Style's stricter requirements (mandatory type hints, mandatory structured docstrings, strict import grouping).
+- PEP 8 is the official, universally recognized standard for Python, so it is easier for all four team members to learn, follow, and review consistently within our project timeline.
+- Django Coding Style — which we are also following — is itself built directly on top of PEP 8, so adopting PEP 8 keeps our code automatically aligned with Django's own conventions. Google Style is not specifically designed around Django, so it does not offer the same natural fit.
+- PEP 8 is directly supported by common Python tools (`flake8`, `pylint`, `autopep8`, `black`), making it simple for us to check and auto-format our code without extra configuration.
+- Google Style's stricter rules (e.g. mandatory type hints, forbidding bare `except`, enforced docstring formats) are better suited to large, multi-team production systems where strict enforcement prevents bugs at scale — that overhead is unnecessary for a single-semester, 4-member student project.
+- **Conclusion:** PEP 8 gives us clean, consistent, and readable code with the least friction for our team size and project scope, which is why it was chosen as our project's primary coding standard.
+
+---
+
 ## References
 
 1. [https://peps.python.org/pep-0008/](https://peps.python.org/pep-0008/)
-2. [https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
-3. [https://www.geeksforgeeks.org/access-modifiers-in-python-public-private-and-protected/](https://www.geeksforgeeks.org/access-modifiers-in-python-public-private-and-protected/)
+2. [https://google.github.io/styleguide/pyguide.html](https://google.github.io/styleguide/pyguide.html)
+3. [https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html](https://visualgit.readthedocs.io/en/latest/pages/naming_convention.html)
+4. [https://www.geeksforgeeks.org/access-modifiers-in-python-public-private-and-protected/](https://www.geeksforgeeks.org/access-modifiers-in-python-public-private-and-protected/)
