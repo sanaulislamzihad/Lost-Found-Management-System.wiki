@@ -68,17 +68,14 @@ For a team project like the **Lost & Found Management System**, where multiple d
 - **Tool support:** PEP 8 is directly supported by common Python tools such as `flake8`, `pylint`, `autopep8`, and `black`, so our code can be checked and auto-formatted with minimal extra configuration.
 - **Right amount of structure:** PEP 8 provides enough structure for consistency and readability without the heavier overhead (mandatory type hints, strict docstring formats, forbidden bare `except`) that larger, enterprise-style guides like Google's require — overhead that isn't necessary for a single-semester, 4-member academic project.
 
-A detailed side-by-side comparison of PEP 8 against the Google Python Style Guide, along with the full reasoning behind this choice, is provided later in this document under [PEP 8 vs. Google Python Style Guide](#pep-8-vs-google-python-style-guide).
-
----
 
 ## Naming Convention
 
 ### 1. General
 
 - Avoid using names that are too general or too wordy.
-  - **✗ Bad Practice:** `data_structure`, `my_list`, `info_map`, `dictionary_for_the_purpose_of_storing_data_representing_word_definitions`
-  - **✓ Good Practice:** `user_profile`, `menu_options`, `word_definitions`
+  - **Donot Follow :** `data_structure`, `my_list`, `info_map`, `dictionary_for_the_purpose_of_storing_data_representing_word_definitions`
+  - **Follow :** `user_profile`, `menu_options`, `word_definitions`
 - When using CamelCase names, capitalize all letters of an abbreviation (e.g. `HTTPServer`).
 
 ### 2. Packages & Modules
