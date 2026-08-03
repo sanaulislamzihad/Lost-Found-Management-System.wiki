@@ -42,11 +42,9 @@
 - GitHub repository created and all team members invited.
 - GitHub Wiki pages created for SRS and Coding Standards documentation.
 - Create a Trello board for this project. Decide on columns (e.g. To Do / In Progress / Review / Done). One member to create and invite the rest.
-- Create a Slack workspace to track team communication and time. One member to create and invite team members via email. Decide when to create topic-specific channels.
 - Coding standards checked — at least 2 standards adopted: **PEP 8** and **Django Coding Style**.
 - Documentation tools checked — **Sphinx** and **pdoc** reviewed with usage, advantages, and disadvantages.
 - Assign module owners for implementation (Authentication, Lost/Found Item Management, Search & Filter, Claim, Notification, Profile, Admin Dashboard).
-- Schedule the next meeting to review sprint progress.
 
 ---
 
