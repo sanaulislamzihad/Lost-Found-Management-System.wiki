@@ -18,13 +18,13 @@
 
 | Action | Allocated team member(s) | deadline |
 |---|---|---|
-| Coding for "Register an Account" function | SZ | 26/08/2026 |
-| Coding for "Log In and Log Out" function | SZ | 26/08/2026 |
-| Coding for "Report a Found Item" function | JF | 26/08/2026 |
-| Coding for "Search and Filter Items" function | JF | 26/08/2026 |
-| Coding for "Claim an Item" function | SS | 26/08/2026 |
-| Coding for "Notifications" function | SS | 26/08/2026 |
-| Coding for "Profile and My History" function | NA | 26/08/2026 |
-| Coding for "Admin Management" function | NA | 26/08/2026 |
-| Coding for "Report a Lost Item" function | RR | 26/08/2026 |
-| Coding for "Check and Approve Claims" function | RR | 26/08/2026 |
+| Coding for "Register an Account" function | SZ | 18/08/2026 |
+| Coding for "Log In and Log Out" function | SZ | 18/08/2026 |
+| Coding for "Report a Found Item" function | JF | 18/08/2026 |
+| Coding for "Search and Filter Items" function | JF | 18/08/2026 |
+| Coding for "Claim an Item" function | SS | 18/08/2026 |
+| Coding for "Notifications" function | SS | 18/08/2026 |
+| Coding for "Profile and My History" function | NA | 18/08/2026 |
+| Coding for "Admin Management" function | NA | 18/08/2026 |
+| Coding for "Report a Lost Item" function | RR | 18/08/2026 |
+| Coding for "Check and Approve Claims" function | RR | 18/08/2026 |
