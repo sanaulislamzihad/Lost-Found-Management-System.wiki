@@ -9,6 +9,7 @@
 ## Decisions
 
 - Unit testing tool "Python unittest" (Django built-in test framework) is selected for the project.
+- The 10 features of the SRS are divided among the team. Each member has selected 2 features and will be responsible for coding and testing them. The full list is given in the Actions table below.
 - Each member will work on a separate branch and open a pull request before merging into `main`.
 - The database models will be built and merged first, so that everyone can start their own feature after that.
 
