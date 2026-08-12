@@ -1,31 +1,33 @@
 # Meeting Minutes 2
 
-**Date/Location:** 12-Aug-2026, Google Meet (Online)
+**Date/Location:** 01-Aug-2026, Google Meet (Online)
 **Attendees:** Md Sanaul Islam Zihad (SZ), Shahed Mehbub Shourov (SS), Jannatun Ferdousi (JF), Natasha Anwar (NA), Ridita Rahman (RR)
 
 **Start Time:** 8:00 PM
-**End Time:** 8:40 PM
+**End Time:** 8:45 PM
 
 ## Decisions
 
-- Unit testing tool "Python unittest" (Django built-in test framework) is selected for the project.
-- The 10 features of the SRS are divided among the team. Each member has selected 2 features and will be responsible for coding and testing them. The full list is given in the Actions table below.
-- Each member will work on a separate branch and open a pull request before merging into `main`.
-- The database models will be built and merged first, so that everyone can start their own feature after that.
+- PEP 8, the official Python style guide, will be used as the Coding Standard for the project. (The full standard is uploaded in the GitHub Wiki.)
+- Documentation tool "Sphinx" is selected for the project.
+- Each member will draw the UI draft of the features they selected in the SRS.
 
 ## Actions
 
-- Complete coding for each function.
+- Complete the UI draft for each feature.
+- Collect all the UI drafts and upload the final Draft UI in the GitHub Wiki.
 
 | Action | Allocated team member(s) | deadline |
 |---|---|---|
-| Coding for "Register an Account" function | SZ | 18/08/2026 |
-| Coding for "Log In and Log Out" function | SZ | 18/08/2026 |
-| Coding for "Report a Found Item" function | JF | 18/08/2026 |
-| Coding for "Search and Filter Items" function | JF | 18/08/2026 |
-| Coding for "Claim an Item" function | SS | 18/08/2026 |
-| Coding for "Notifications" function | SS | 18/08/2026 |
-| Coding for "Profile and My History" function | NA | 18/08/2026 |
-| Coding for "Admin Management" function | NA | 18/08/2026 |
-| Coding for "Report a Lost Item" function | RR | 18/08/2026 |
-| Coding for "Check and Approve Claims" function | RR | 18/08/2026 |
+| Create a Draft UI Design for "Register an Account" feature | SZ | 03/08/2026 |
+| Create a Draft UI Design for "Log In and Log Out" feature | SZ | 03/08/2026 |
+| Create a Draft UI Design for "Report a Found Item" feature | JF | 03/08/2026 |
+| Create a Draft UI Design for "Search and Filter Items" feature | JF | 03/08/2026 |
+| Create a Draft UI Design for "Claim an Item" feature | SS | 03/08/2026 |
+| Create a Draft UI Design for "Notifications" feature | SS | 03/08/2026 |
+| Create a Draft UI Design for "Profile and My History" feature | NA | 03/08/2026 |
+| Create a Draft UI Design for "Admin Management" feature | NA | 03/08/2026 |
+| Create a Draft UI Design for "Report a Lost Item" feature | RR | 03/08/2026 |
+| Create a Draft UI Design for "Check and Approve Claims" feature | RR | 03/08/2026 |
+| Create a Draft UI Design for the Home Page | RR | 03/08/2026 |
+| Collect all the UI drafts and upload the final Draft UI in the GitHub Wiki | SZ | 03/08/2026 |
