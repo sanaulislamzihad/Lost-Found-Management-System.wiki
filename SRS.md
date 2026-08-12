@@ -12,42 +12,11 @@
 | Shahed Mehbub Shourov | 2231427042 |
 | Jannatun Ferdousi | 2232429042 |
 | Natasha Anwar | 2233128642 |
-| Rhidita Rahman  | 2311267042 |
+| Ridita Rahman | 2311267042 |
 
-**Course:** Software Engineering (CSE - 327)
-**Institution:** North South University
-**Date:** 7 July 2026
-
----
-
-## Table of Contents
-
-- [Revision History](#revision-history)
-- [Chapter 1: Introduction](#chapter-1-introduction)
-  - [1.1 Purpose](#11-purpose)
-  - [1.2 Intended Audience](#12-intended-audience)
-  - [1.3 Intended Use](#13-intended-use)
-  - [1.4 Product Scope](#14-product-scope)
-  - [1.5 Risk Definition](#15-risk-definition)
-- [Chapter 2: Overall Description](#chapter-2-overall-description)
-  - [2.1 User Classes and Characteristics](#21-user-classes-and-characteristics)
-  - [2.2 User Needs](#22-user-needs)
-  - [2.3 Operating Environment](#23-operating-environment)
-  - [2.4 Constraints](#24-constraints)
-  - [2.5 Assumptions](#25-assumptions)
-- [Chapter 3: Requirements](#chapter-3-requirements)
-  - [3.1 Functional Requirements](#31-functional-requirements)
-    - [3.1.1 Authentication Requirements](#311-authentication-requirements)
-    - [3.1.2 Lost Item Management Requirements](#312-lost-item-management-requirements)
-    - [3.1.3 Found Item Management Requirements](#313-found-item-management-requirements)
-    - [3.1.4 Search & Filter Requirements](#314-search--filter-requirements)
-    - [3.1.5 Item Claim Requirements](#315-item-claim-requirements)
-    - [3.1.6 Notification Requirements](#316-notification-requirements)
-    - [3.1.7 User Profile Requirements](#317-user-profile-requirements)
-    - [3.1.8 Admin Dashboard Requirements](#318-admin-dashboard-requirements)
-    - [3.1.9 Database Requirements](#319-database-requirements)
-  - [3.2 Non-Functional Requirements](#32-non-functional-requirements)
-- [Appendix A: Glossary](#appendix-a-glossary)
+**North South University**
+**Software Engineering (CSE - 327)**
+**10 July 2026**
 
 ---
 
@@ -55,466 +24,372 @@
 
 | Revision | Date | Author(s) | Description |
 |---|---|---|---|
-| 1.0 | 07.07.2026 | Md Sanaul Islam Zihad | Initial draft — Introduction and Overall Description, Added Functional and Non-Functional Requirements, Added Glossary and final formatting |
+| 1.0 | 07.07.2026 | Md Sanaul Islam Zihad | Chapter 1 - Introduction |
+| 2.0 | 08.07.2026 | Jannatun Ferdousi | Chapter 2 - Overall Description |
+| 3.0 | 09.07.2026 | Shahed Mehbub Shourov | Chapter 3 - Functional Requirements |
+| 4.0 | 09.07.2026 | Natasha Anwar | Non-Functional and Database Requirements |
+| 5.0 | 10.07.2026 | Ridita Rahman | Feature allocation table, Glossary and final formatting |
 
 ---
 
-## Chapter 1: Introduction
+# Chapter 1
 
-Lost personal belongings are a common and recurring problem on university and workplace campuses. Items such as ID cards, wallets, phones, books, and electronic accessories are frequently misplaced, and there is currently no centralized, reliable way for a person who has lost an item to connect with a person who has found it. This often results in permanently lost belongings, wasted time, and unnecessary frustration for students, staff, and campus security personnel. If this process could be digitized and centralized, the effort required to reunite lost items with their owners would be significantly reduced.
+# Introduction
 
-### 1.1 Purpose
+Every day students and staff lose small things on campus. ID cards, wallets, phones, water bottles, books and headphones get left behind in classrooms, buses, the library or the cafeteria. Right now there is no single place where a person who lost something can find the person who picked it up. Some people post in Facebook groups, some go to the security office, and most items are never returned. If this whole process is done online in one place, it will be much easier to return a lost item to its real owner.
 
-To create a "Lost & Found Management System" web application that allows students and staff to report lost items, report found items, search and filter existing reports by category, location, and date, upload images of items, and claim items that belong to them. The system also provides a verification workflow so that a Security Officer can approve or reject claims before an item is handed over, and gives an Admin the tools to manage users, posts, categories, and reports across the platform.
+## 1.1 Purpose
 
-### 1.2 Intended Audience
+To create a "Lost & Found Management System" web application that lets students and staff report a lost item, report a found item, search and filter all the posts, upload a photo of the item, and claim an item that belongs to them. The system also gives a Security Officer a page to check every claim and approve or reject it before the item is handed over. An Admin can manage the users, the posts and the categories, and can see the statistics of the whole system.
+
+## 1.2 Intended Audience
 
 - Developers
-
 - Project Testers
+- University IT and Security Office
 
-- University IT / Security Administration
+## 1.3 Intended Use
 
-### 1.3 Intended Use
+*Developers:*
 
-*• Developers:*
+Developers can use this SRS to understand what the project is about, which part they should focus on more, which part can be improved, and if there is any scope to add new features later.
 
-Developers can use this SRS to understand the scope of the project, which modules require the most attention, which parts can be improved, and whether there is room to add new features in future iterations.
+*Project Testers:*
 
-*• Project Testers:*
+Testers can use this SRS to test the software as per the requirements. This makes the testing more organised, because from the SRS a tester can easily see where to look and what kind of error or bug to search for.
 
-Testers can use this SRS to test the software against the stated requirements. This makes testing more organized, since testers can identify exactly where to look and what kind of errors or bugs to search for.
+*University IT and Security Office:*
 
-*• University IT / Security Administration:*
+The security and IT staff can use this SRS to understand how the claim checking works and how the system stops a wrong person from taking someone else's item.
 
-The security and administrative staff can use this SRS to understand how claim verification works and how the system helps reduce fraudulent or unauthorized claims of lost items.
+## 1.4 Product Scope
 
-### 1.4 Product Scope
-
-This is a completely new, web-based application built from scratch to help students, staff, and security personnel manage lost and found items across a campus or organization.
+This web based application is for students and staff of a campus who have lost an item or have found someone else's item. This is a completely new application that we will build from scratch.
 
 Benefits of this web application:
 
-1. A user can report a lost item with details such as category, description, location, and date.
-
-2. A user can report a found item so that the rightful owner can be notified.
-
-3. A user can search and filter lost/found items by category, location, or date.
-
-4. A user can upload an image of the item to help with identification.
-
-5. A user can submit a claim for an item that belongs to them.
-
-6. A Security Officer can verify claims and approve or reject them before an item is released.
-
-7. Users receive notifications when a claim is approved/rejected or when a new item matching their report is posted.
-
-8. An Admin can manage users, item posts, categories, and generate reports.
+- User can report a lost item with photo, category, place and date.
+- User can report a found item so the real owner can get it back.
+- User can search and filter all the items by keyword, category, place or date.
+- User can claim an item that belongs to them.
+- Security Officer can check the claim and approve or reject it.
+- User gets a notification when the claim is approved or rejected.
+- User can see all of their own posts and claims in one page.
+- Admin can manage users, posts, categories and see the statistics.
 
 Objective of our web application is to:
 
-1. Give the campus community a centralized, reliable channel to report and recover lost items.
-
-2. Reduce the time and effort required to reunite an owner with a lost item.
+- Give the campus one common place to report and find lost items.
+- Reduce the time and effort needed to return an item to its owner.
 
 Goals:
 
-1. Our goal is to ensure that no lost item goes unclaimed due to a lack of communication between the finder and the owner.
+- Our goal is that no item stays lost only because the finder and the owner could not find each other.
+- We are providing an online platform so that a user can report or search an item instantly, from anywhere.
+- Security checking makes sure that an item is given only to the real owner.
 
-2. We are providing an online platform so that users can report and search for items instantly, from anywhere.
+## 1.5 Risk Definition
 
-3. Security verification ensures that items are only released to their rightful owners, preventing fraudulent claims.
-
-### 1.5 Risk Definition
-
-1. For an unstable network connection, uploading images or submitting reports can fail or be delayed.
-
-2. A large number of simultaneous claim requests may be difficult for the Security Officer to process in a timely manner.
-
-3. Too many users accessing the system at the same time can cause server traffic and slow response times.
-
-4. Users may submit false claims for items that do not belong to them.
+- For an unstable network connection, uploading a photo or submitting a report can fail.
+- Too many claim requests at the same time can be hard for the Security Officer to check on time.
+- Too many users at the same time can cause server traffic and make the site slow.
+- Some users may give a false claim for an item that is not theirs.
 
 ---
 
-## Chapter 2: Overall Description
+# Chapter 2
 
-We are going to build a web-based application that provides a centralized platform for reporting, searching, and claiming lost and found items. It will serve as a common platform for item owners, item finders, security personnel who verify claims, and administrators who oversee the platform. This is a completely new product, built from scratch.
+# Overall Description
 
-### 2.1 User Classes and Characteristics
+We are going to build a web based application that will be one common place for reporting, searching and claiming lost and found items. It will be used by the person who lost an item, the person who found an item, the Security Officer who checks the claims, and the Admin who manages the whole platform. This is completely a new product and we are going to build it from scratch.
 
-This web-based application helps students and staff who have lost an item, or who have found an item belonging to someone else. The application is designed to be simple and intuitive so that anyone on campus can use it without prior training.
+## 2.1 User Classes and Characteristics
+
+This web based application helps students and staff who lost an item or found an item on campus. The application is simple so anyone can use it without any training.
 
 - User can be a Student.
-
 - User can be a member of Staff.
+- User can be a Security Officer who checks and approves the claims.
+- User can be an Admin who manages the platform.
 
-- User can be a Security Officer responsible for verifying and approving claims.
+## 2.2 User Needs
 
-- User can be an Admin responsible for managing the overall platform.
+Students and staff will use this application when they lose or find something on campus. If they need to report a lost item, report a found item, search the old posts or claim an item, they can do it from this system. They also need to know when their claim is approved or rejected. On the other hand, the Security Officer needs a simple page to see the pending claims and check the real owner before giving the item, and the Admin needs the tools to manage the users, the posts and the categories.
 
-### 2.2 User Needs
+## 2.3 Operating Environment
 
-Students and staff will use this application whenever they lose or find an item on campus. If they need to report a lost item, report a found item, search existing posts, or claim an item, they can do so through this system. They also need to be notified when their claim is approved or rejected, or when a new item is posted that matches the category of something they reported as lost. On the other hand, Security Officers need a simple way to review pending claims and verify the rightful owner before releasing an item, and Admins need tools to manage users, posts, categories, and generate reports on system activity.
+Operating environment for the Lost & Found Management System is as listed below:
 
-### 2.3 Operating Environment
-
-- Operating system: Any operating system that supports a modern web browser.
-
-- Database: SQLite (development), with the option to migrate to PostgreSQL for production.
-
+- Operating system: Any kind of OS which supports browsing.
+- Database: SQLite.
 - Platform: Python, Django Framework.
+- Frontend: HTML, CSS, Bootstrap, JavaScript.
 
-- Frontend: HTML5, CSS3, Bootstrap, JavaScript
+## 2.4 Constraints
 
-### 2.4 Constraints
+- We have to develop the application in Python language.
+- The developed system must work in any standard web browser on Windows, macOS and mobile.
+- We have to finish the project within one semester.
 
-- The application has to be developed using the Python / Django framework.
-
-- The developed system must be accessible from any standard web browser on Windows, macOS, and mobile devices.
-
-- The project has to be completed within one academic semester.
-
-### 2.5 Assumptions
+## 2.5 Assumptions
 
 - Users can read and write English.
-
-- Users have devices that support internet browsing (desktop or mobile).
-
-- Users have a stable internet connection.
-
-- Users are familiar with basic web navigation and can interact with a standard website.
+- Users have devices that support internet service.
+- Users have an internet connection.
+- Users are familiar with web browsing and can interact with a website.
 
 ---
 
-## Chapter 3: Requirements
+# Chapter 3
 
-### 3.1 Functional Requirements
+# Requirements
 
-Functional requirements are grouped into nine modules below. Each requirement follows the user-story format (As a / I want / so that), and every requirement's Confirmation section lists the exact, testable acceptance criteria a developer or tester must verify before the requirement is considered complete.
+## 3.1 Functional Requirements
 
-#### 3.1.1 Authentication Requirements
+There are **10 features** in this system. Every feature is written in the user story format, and the Confirmation part shows exactly what a tester has to check before the feature is accepted.
 
-**FR-1.1 — As a user (Student / Staff)**
+---
 
-I want to register an account on the system
+### Feature 1
 
-*so that, I can securely access lost and found services under my own identity.*
+**As a user**
 
-** Confirmation (Acceptance Criteria):**
+I want to register an account in the system
 
-- User has to provide full name, university/employee ID, email, and password to register.
+*so that, I can use the lost and found services with my own identity.*
 
-- System must validate that the email is a valid, unused email address.
+**Confirmation**
 
-- Password must meet minimum strength requirements (e.g. at least 8 characters).
+- User has to put full name, university/employee ID, email and password to register.
+- System will check that the email is valid and not already used.
+- Password must be at least 8 characters.
+- User has to verify the email before the account becomes active.
+- If the same ID or email is used again, the system will show an error message.
 
-- User must verify their email address before the account is activated.
+---
 
-- Duplicate registration with the same ID or email must be rejected with an error message.
+### Feature 2
 
-**FR-1.2 — As a registered user**
+**As a registered user**
 
 I want to log in and log out of the system
 
-*so that, I can access my account securely and end my session when done.*
+*so that, I can use my account safely and close my session when I am done.*
 
-** Confirmation (Acceptance Criteria):**
+**Confirmation**
 
-- User can log in using their registered email and password.
+- User can log in with the registered email and password.
+- System will show a clear error message if the email or password is wrong.
+- System will lock the account for some time after many wrong login attempts.
+- User can log out and the session will end immediately.
+- User can reset a forgotten password by a link sent to the email.
 
-- System will show a clear error message for incorrect login credentials.
+---
 
-- System will lock the account temporarily after multiple failed login attempts.
+### Feature 3
 
-- User can log out, which ends the active session immediately.
-
-- User can reset a forgotten password via a verification link sent to their email.
-
-#### 3.1.2 Lost Item Management Requirements
-
-**FR-2.1 — As a user**
+**As a user**
 
 I want to report a lost item
 
 *so that, other users or the finder can help me get it back.*
 
-** Confirmation (Acceptance Criteria):**
-
-- User has to enter item name, category, description, last known location, and date lost.
-
-- User can optionally upload one or more photos of the item.
-
-- System will validate that all mandatory fields are filled before submission.
-
-- System will save the report with status "Pending" and display it in the browse list.
-
-- User will get a notification if a matching found item is later reported.
-
-**FR-2.2 — As a user**
-
-I want to edit or delete my own lost item report
-
-*so that, I can correct mistakes or remove the post once the item is recovered.*
-
-**Confirmation (Acceptance Criteria):**
-
-- User can only edit or delete reports that they personally created.
-
-- System will show a confirmation prompt before deleting a report.
-
-- System will mark a recovered item's report as "Resolved" instead of only deleting it, to keep history.
-
-#### 3.1.3 Found Item Management Requirements
-
-**FR-3.1 — As a user**
-
-I want to report a found item
-
-*so that, the rightful owner can be notified and reclaim their belonging.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User has to enter item name, category, description, location found, and date found.
-
-- User can optionally upload one or more photos of the item.
-
-- System will validate that all mandatory fields are filled before submission.
-
-- System will save the report with status "Available" and display it in the browse list.
-
-- User will be notified when someone submits a claim for the item.
-
-**FR-3.2 — As a user**
-
-I want to edit or delete my own found item report
-
-*so that, I can keep the listing accurate or remove it once the item is returned.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User can only edit or delete reports that they personally created.
-
-- System will automatically mark a found item's report as "Claimed" once a claim is approved.
-
-- System will show a confirmation prompt before deleting a report.
-
-#### 3.1.4 Search & Filter Requirements
-
-**FR-4.1 — As a user**
-
-I want to search lost and found items by keyword
-
-*so that, I can quickly check if my item has already been found or reported.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User can search by item name, category, or description keyword.
-
-- System will display a list of matching lost/found posts within 3 seconds.
-
-- User can click on a post to view full details, including image and status.
-
-- System will display "No results found" when a search returns nothing.
-
-**FR-4.2 — As a user**
-
-I want to filter items by category, location, or date
-
-*so that, I can narrow down results and find relevant items quickly.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User can select one or more filters: category, location, and date range.
-
-- System will update the results list dynamically based on the selected filters.
-
-- Filters can be combined with the keyword search from FR-4.1.
-
-- User can clear all filters to return to the full, unfiltered list.
-
-#### 3.1.5 Item Claim Requirements
-
-**FR-5.1 — As a user**
-
-I want to claim an item
-
-*so that, I can retrieve my lost item from the finder or security office.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User has to select the found item post and submit a claim request.
-
-- User has to provide proof of ownership details (e.g. a unique mark, purchase receipt, or ID match).
-
-- System will not allow a user to submit more than one active claim on the same item.
-
-- System will forward the claim request to the Security Officer for verification with status "Pending".
-
-- User will be notified once the claim is approved or rejected.
-
-**FR-5.2 — As a Security Officer**
-
-I want to verify claims and approve or reject them
-
-*so that, items are only released to their rightful owners.*
-
-** Confirmation (Acceptance Criteria):**
-
-- Security Officer can view a list of all pending claim requests, sorted by submission date.
-
-- Security Officer can review the claimant's proof of ownership against the item's stored details.
-
-- Security Officer can approve or reject a claim, with a mandatory remark when rejecting.
-
-- Approving a claim automatically updates the item's status to "Claimed" and closes other pending claims on it.
-
-- System will automatically notify the claimant of the final decision.
-
-#### 3.1.6 Notification Requirements
-
-**FR-6.1 — As a user**
-
-I want to receive notifications about my activity
-
-*so that, I stay updated about my reports, claims, and matching items without checking manually.*
-
-** Confirmation (Acceptance Criteria):**
-
-- System will notify the user when their claim is approved or rejected.
-
-- System will notify the user when a new found item matching their lost report's category is posted.
-
-- System will notify the finder when someone submits a claim on their found item post.
-
-- Notifications will be visible inside the application in a dedicated notifications panel.
-
-- User can optionally enable an email copy of each notification.
-
-#### 3.1.7 User Profile Requirements
-
-**FR-7.1 — As a registered user**
-
-I want to view and edit my profile information
-
-*so that, my contact details stay accurate and I control what others can see.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User can view their name, ID, email, and phone number on a profile page.
-
-- User can edit their phone number and profile photo; email/ID remain fixed after registration.
-
-- System will validate new data before saving changes.
-
-**FR-7.2 — As a registered user**
-
-I want to view the history of my own lost/found reports and claims
-
-*so that, I can track the status of everything I have posted or claimed.*
-
-** Confirmation (Acceptance Criteria):**
-
-- User can view a list of all lost/found items they have reported, with current status.
-
-- User can view a list of all claims they have submitted, with approval/rejection status.
-
-- List can be filtered by status: Pending, Available, Claimed, Resolved.
-
-#### 3.1.8 Admin Dashboard Requirements
-
-**FR-8.1 — As a Admin**
-
-I want to manage user accounts
-
-*so that, I can keep the platform's user base accurate and safe.*
-
-** Confirmation (Acceptance Criteria):**
-
-- Admin can view a list of all registered users with their role and status.
-
-- Admin can activate, deactivate, or delete a user account.
-
-- Admin can assign or change a user's role (Student, Staff, Security Officer, Admin).
-
-**FR-8.2 — As a Admin**
-
-I want to manage item posts and categories
-
-*so that, the platform remains organized and free of duplicate or inappropriate content.*
-
-** Confirmation (Acceptance Criteria):**
-
-- Admin can view, edit, or remove any lost/found item post.
-
-- Admin can add, edit, or remove item categories.
-
-- Admin can review posts flagged as inappropriate by other users and take action (approve/remove).
-
-**FR-8.3 — As a Admin**
-
-I want to view system-wide reports and statistics
-
-*so that, I can monitor overall platform activity and performance.*
-
-** Confirmation (Acceptance Criteria):**
-
-- Admin can view total counts of lost items, found items, and successful claims.
-
-- Admin can view claim approval/rejection statistics over a selected date range.
-
-- Admin can export activity reports (e.g. as CSV or PDF).
-
-#### 3.1.9 Database Requirements
-
-These requirements describe how the system's core data must be structured and stored to correctly support the modules above.
-
-- The system shall maintain a Users table storing name, ID, email, hashed password, role, and account status.
-
-- The system shall maintain an Items table storing item name, category, description, location, date, type (lost/found), status, and image reference for each report, linked to the reporting user.
-
-- The system shall maintain a Categories table used to classify items (e.g. Electronics, Documents, Accessories, Bags).
-
-- The system shall maintain a Claims table linking a claimant, an item, proof-of-ownership details, verification status, and the reviewing Security Officer.
-
-- The system shall maintain a Notifications table logging each notification sent to a user, with a read/unread flag.
-
-- The database shall enforce referential integrity between Users, Items, Claims, and Categories (e.g. an item cannot reference a non-existent category).
-
-- Uploaded images shall be stored in a dedicated media directory/storage service, with only the file path saved in the database.
-
-### 3.2 Non-Functional Requirements
-
-**Performance Requirements:**
-
-- The system must remain responsive under a high number of concurrent users without failure.
-
-- Response to any user interaction must take no longer than 3 seconds to appear on screen.
-
-**Security Requirements:**
-
-- The system will use a secure database with hashed passwords.
-
-- Normal users can only view and submit their own reports/claims; they cannot edit or delete other users' posts.
-
-- Only the Security Officer role can approve or reject claim requests.
-
-**Error Handling:**
-
-- The system must handle expected and unexpected errors in a way that prevents data loss and minimizes downtime.
-
-**Safety Requirements:**
-
-- System use must not expose any user's private contact information to other users without consent.
+**Confirmation**
+
+- User has to put the item name, category, description, last known place and the date it was lost.
+- User can upload a photo of the item.
+- System will check that all the required fields are filled before saving.
+- System will save the post with the status "Pending" and show it in the item list.
+- User can edit or delete only their own post, and the system will ask for confirmation before deleting.
+- User can mark the post as "Resolved" after getting the item back.
 
 ---
 
-## Appendix A: Glossary
+### Feature 4
 
-SRS: A software requirements specification (SRS) is a description of a software system to be developed. It lays out functional and non-functional requirements, and may include use cases describing user interactions the software must support.
+**As a user**
 
-Claim Verification: The process by which a Security Officer confirms that a person requesting a found item is its rightful owner before the item is released.
+I want to report a found item
 
-Category: A classification tag (e.g. Electronics, Documents, Accessories, Bags) used to group similar lost or found items for easier searching and filtering.
+*so that, the real owner can be notified and take it back.*
 
-QR Code Verification: An optional feature where a unique QR code is generated for an approved claim, which can be scanned at the security office to confirm and finalize the handover of an item.
+**Confirmation**
+
+- User has to put the item name, category, description, place found and the date it was found.
+- User can upload a photo of the item.
+- System will check that all the required fields are filled before saving.
+- System will save the post with the status "Available" and show it in the item list.
+- User can edit or delete only their own post, and the system will ask for confirmation before deleting.
+- System will change the status to "Claimed" automatically after a claim is approved.
+
+---
+
+### Feature 5
+
+**As a user**
+
+I want to search and filter the lost and found items
+
+*so that, I can quickly check if my item is already posted by someone.*
+
+**Confirmation**
+
+- User can search by item name, category or any word from the description.
+- User can filter the list by category, place and date range.
+- Search and filter can be used together at the same time.
+- System will show the matching posts within 3 seconds.
+- User can click a post to see the full details with the photo and the status.
+- System will show "No results found" if nothing matches, and the user can clear all filters.
+
+---
+
+### Feature 6
+
+**As a user**
+
+I want to claim an item
+
+*so that, I can get my lost item back from the finder or the security office.*
+
+**Confirmation**
+
+- User has to open a found item post and submit a claim request.
+- User has to give proof of ownership, for example a special mark on the item, a purchase receipt or an ID match.
+- System will not allow the same user to give more than one active claim on the same item.
+- System will send the claim to the Security Officer with the status "Pending".
+- User can see all of their claims and the current status of each one.
+
+---
+
+### Feature 7
+
+**As a Security Officer**
+
+I want to check the claims and approve or reject them
+
+*so that, an item is given only to its real owner.*
+
+**Confirmation**
+
+- Security Officer can see the list of all pending claims, sorted by date.
+- Security Officer can see the claimant's proof of ownership beside the item details.
+- Security Officer can approve or reject a claim, and a remark is required when rejecting.
+- When a claim is approved, the item status becomes "Claimed" and the other pending claims on that item are closed.
+- System will inform the claimant about the final decision automatically.
+
+---
+
+### Feature 8
+
+**As a user**
+
+I want to get notifications about my activity
+
+*so that, I stay updated about my posts and claims without checking again and again.*
+
+**Confirmation**
+
+- System will notify the user when their claim is approved or rejected.
+- System will notify the user when a new found item of the same category as their lost post is added.
+- System will notify the finder when someone submits a claim on their found item post.
+- All notifications will be shown in a notification panel inside the application with a read/unread mark.
+- User can turn on an email copy of the notifications.
+
+---
+
+### Feature 9
+
+**As a registered user**
+
+I want to see and edit my profile and my history
+
+*so that, my contact details stay correct and I can track everything I posted or claimed.*
+
+**Confirmation**
+
+- User can see their name, ID, email and phone number in the profile page.
+- User can edit the phone number and the profile photo, but the email and the ID cannot be changed after registration.
+- System will check the new data before saving it.
+- User can see the list of all lost and found items they posted, with the current status.
+- User can see the list of all claims they submitted, with the approved or rejected status.
+- The list can be filtered by status: Pending, Available, Claimed and Resolved.
+
+---
+
+### Feature 10
+
+**As an Admin**
+
+I want to manage the users, the posts and the categories, and see the statistics
+
+*so that, the platform stays clean, organised and safe.*
+
+**Confirmation**
+
+- Admin can see the list of all registered users with their role and status.
+- Admin can activate, deactivate or delete a user account, and can change a user's role (Student, Staff, Security Officer, Admin).
+- Admin can view, edit or remove any lost or found post.
+- Admin can add, edit or remove the item categories.
+- Admin can see the total number of lost items, found items and successful claims.
+- Admin can export the activity report as a CSV file.
+
+---
+
+### Feature Allocation
+
+Each team member is responsible for 2 features.
+
+| Team Member | Feature 1 | Feature 2 |
+|---|---|---|
+| Md Sanaul Islam Zihad | Feature 1 - Register an account | Feature 2 - Log in and log out |
+| Jannatun Ferdousi | Feature 4 - Report a found item | Feature 5 - Search and filter items |
+| Shahed Mehbub Shourov | Feature 6 - Claim an item | Feature 8 - Notifications |
+| Natasha Anwar | Feature 9 - Profile and my history | Feature 10 - Admin management |
+| Ridita Rahman | Feature 3 - Report a lost item | Feature 7 - Check and approve claims |
+
+## 3.2 Non Functional Requirements
+
+**Performance Requirements:**
+
+- The system must handle a high number of users at the same time without any fault.
+- Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+
+**Security Requirements:**
+
+- System will use a secure database and all passwords will be stored in hashed form.
+- A normal user can only edit or delete their own posts and claims, not other users' posts.
+- Only the Security Officer role can approve or reject a claim.
+
+**Error Handling:**
+
+- The system must handle expected and unexpected errors in a way that prevents loss of information and long down time.
+
+**Safety Requirements:**
+
+- The system must not show any user's private contact information to another user without permission.
+
+## 3.3 Database Requirements
+
+- The system will keep a **Users** table with name, ID, email, hashed password, role and account status.
+- The system will keep an **Items** table with item name, category, description, place, date, type (lost/found), status, photo path and the user who posted it.
+- The system will keep a **Categories** table to group the items, for example Electronics, Documents, Accessories and Bags.
+- The system will keep a **Claims** table with the claimant, the item, the proof of ownership, the status and the Security Officer who checked it.
+- The system will keep a **Notifications** table with each notification sent to a user and a read/unread flag.
+- The database will keep the relations correct between Users, Items, Claims and Categories, so an item cannot point to a category that does not exist.
+- Uploaded photos will be saved in a media folder and only the file path will be saved in the database.
+
+---
+
+# Appendix A
+
+# Glossary
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The software requirements specification lays out the functional and non-functional requirements, and it may include a set of use cases that describe the user interactions that the software must provide.
+
+**Claim:** A request made by a user to take back an item that they say belongs to them.
+
+**Claim Verification:** The process where a Security Officer checks that the person asking for an item is the real owner, before the item is handed over.
+
+**Category:** A tag like Electronics, Documents, Accessories or Bags, used to group similar items so they are easier to search.
+
+**MVT:** Model-View-Template, the architectural pattern used by the Django framework, where the Model holds the data, the View holds the logic and the Template shows the page to the user.
