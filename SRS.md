@@ -29,6 +29,7 @@
 | 3.0 | 09.07.2026 | Shahed Mehbub Shourov | Chapter 3 - Functional Requirements |
 | 4.0 | 09.07.2026 | Natasha Anwar | Non-Functional and Database Requirements |
 | 5.0 | 10.07.2026 | Ridita Rahman | Feature allocation table, Glossary and final formatting |
+| 6.0 | 15.08.2026 | Md Sanaul Islam Zihad | Feature 1 and 2 updated after coding. Email verification and password reset dropped from the scope. Login lock made exact: 5 tries, 15 minutes |
 
 ---
 
@@ -163,8 +164,8 @@ I want to register an account in the system
 - User has to put full name, university/employee ID, email and password to register.
 - System will check that the email is valid and not already used.
 - Password must be at least 8 characters.
-- User has to verify the email before the account becomes active.
 - If the same ID or email is used again, the system will show an error message.
+- The password will be stored in hashed form, never as plain text.
 
 ---
 
@@ -179,10 +180,9 @@ I want to log in and log out of the system
 **Confirmation**
 
 - User can log in with the registered email and password.
-- System will show a clear error message if the email or password is wrong.
-- System will lock the account for some time after many wrong login attempts.
+- System will show a clear error message if the email or password is wrong. The message will not say which one of the two was wrong.
+- System will lock the account for 15 minutes after 5 wrong login attempts in a row. A correct password will not open a locked account either.
 - User can log out and the session will end immediately.
-- User can reset a forgotten password by a link sent to the email.
 
 ---
 
