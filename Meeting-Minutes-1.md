@@ -10,6 +10,17 @@
 
 - Python Programming Language is selected for the project.
 - Django is selected as a FrameWork.
+- The 10 features of the application are divided among the team. Each member has selected 2 features and will be responsible for those two all the way through, from the SRS write-up to the UI draft, the coding and the testing. The selection is given in the table below.
+
+### Selected features
+
+| Team member | Feature | Feature |
+|---|---|---|
+| Md Sanaul Islam Zihad (SZ) | Feature 1 - Register an account | Feature 2 - Log in and log out |
+| Jannatun Ferdousi (JF) | Feature 4 - Report a found item | Feature 5 - Search and filter items |
+| Shahed Mehbub Shourov (SS) | Feature 6 - Claim an item | Feature 8 - Notifications |
+| Natasha Anwar (NA) | Feature 9 - Profile and my history | Feature 10 - Admin management |
+| Ridita Rahman (RR) | Feature 3 - Report a lost item | Feature 7 - Check and approve claims |
 
 ## Actions
 

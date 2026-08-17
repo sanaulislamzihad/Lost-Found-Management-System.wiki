@@ -10,6 +10,7 @@ Decisions Needed
 ================
 - Decision about the programming language that the team will use in the project.
 - Decision about the frameworks (for implementation purposes) that the team will use in the project.
+- Decision about how the 10 features of the application will be divided among the team. Each member needs to select 2 features and will then be responsible for those two all the way through, from the SRS write-up to the UI draft, the coding and the testing.
 
 General Items
 =============
